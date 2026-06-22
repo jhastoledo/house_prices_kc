@@ -1,0 +1,34 @@
+projeto:
+  nome: "house_prices_kc"
+  versao: "0.1.0"
+  autor: "Jhonnes Toledo"
+  descricao: "Predicao de precos de imoveis em King County (Seattle)"
+
+caminhos:
+  dados_raw: "data/raw/"
+  dados_processed: "data/processed/"
+  modelos: "models/"
+  reports: "reports/"
+  figures: "reports/figures/"
+  dados_brutos: "kc_house_data.csv"
+
+dados:
+  test_size: 0.2
+  val_size: 0.1
+  random_state: 42
+  stratify: false
+  target_col: "price"
+  id_col: "id"
+
+modelo:
+  tipo: "regressao"
+  params:
+    random_state: 42
+  cv_folds: 5
+  scoring: "neg_root_mean_squared_error"
+
+avaliacao:
+  metricas: ["rmse", "mae", "r2", "mape"]
+
+deploy:
+  plataforma: "streamlit_cloud"

@@ -1,0 +1,47 @@
+{
+  "FEATURES": [
+    "sqft_living",
+    "sqft_living15",
+    "sqft_lot",
+    "sqft_lot15",
+    "bedrooms",
+    "bathrooms",
+    "floors",
+    "grade",
+    "view",
+    "condition",
+    "lat",
+    "long",
+    "house_age",
+    "years_since_renovation",
+    "sale_month",
+    "waterfront",
+    "was_renovated",
+    "has_basement"
+  ],
+  "NUM_FEATURES": [
+    "sqft_living",
+    "sqft_living15",
+    "sqft_lot",
+    "sqft_lot15",
+    "bedrooms",
+    "bathrooms",
+    "floors",
+    "grade",
+    "view",
+    "condition",
+    "lat",
+    "long",
+    "house_age",
+    "years_since_renovation",
+    "sale_month"
+  ],
+  "BIN_FEATURES": [
+    "waterfront",
+    "was_renovated",
+    "has_basement"
+  ],
+  "TARGET": "price",
+  "TARGET_LOG": "price_log",
+  "target_is_log": true
+}

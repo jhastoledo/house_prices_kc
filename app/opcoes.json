@@ -1,0 +1,67 @@
+{
+  "ranges": {
+    "sqft_living": [
+      720.0,
+      4921.100000000006
+    ],
+    "sqft_living15": [
+      950.0,
+      4050.0
+    ],
+    "sqft_lot": [
+      1005.0,
+      212192.2200000003
+    ],
+    "bedrooms": [
+      0,
+      6
+    ],
+    "bathrooms": [
+      0.0,
+      4.25
+    ],
+    "floors": [
+      1.0,
+      3.5
+    ],
+    "grade": [
+      1,
+      13
+    ],
+    "view": [
+      0,
+      4
+    ],
+    "condition": [
+      1,
+      5
+    ],
+    "house_age": [
+      0,
+      115
+    ],
+    "lat": [
+      47.1593,
+      47.7776
+    ],
+    "long": [
+      -122.519,
+      -121.315
+    ]
+  },
+  "medianas": {
+    "sqft_living": 1910.0,
+    "sqft_living15": 1840.0,
+    "sqft_lot": 7600.0,
+    "bedrooms": 3,
+    "bathrooms": 2.25,
+    "floors": 1.5,
+    "grade": 7,
+    "view": 0,
+    "condition": 3,
+    "house_age": 40,
+    "sqft_lot15": 7615.0,
+    "years_since_renovation": 38.0,
+    "sale_month": 6
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "modelo": "XGBoost (Ray Tune + OptunaSearch)",
+  "target_log": true,
+  "rmse_log": 0.15900975726680147,
+  "r2_log": 0.9112934310057853,
+  "rmse_dolar": 118264.22365297182,
+  "mae_dolar": 64190.962762766016,
+  "mape": 11.527330723354604,
+  "r2_dolar": 0.9074829291665206,
+  "features": [
+    "sqft_living",
+    "sqft_living15",
+    "sqft_lot",
+    "sqft_lot15",
+    "bedrooms",
+    "bathrooms",
+    "floors",
+    "grade",
+    "view",
+    "condition",
+    "lat",
+    "long",
+    "house_age",
+    "years_since_renovation",
+    "sale_month",
+    "waterfront",
+    "was_renovated",
+    "has_basement"
+  ],
+  "hiperparametros": {
+    "n_estimators": 711,
+    "max_depth": 7,
+    "lr": 0.01896461312379907,
+    "subsample": 0.9654051491897581,
+    "colsample": 0.6450970622971969
+  }
+}
