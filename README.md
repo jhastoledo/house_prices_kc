@@ -7,7 +7,7 @@
 [![GeoPandas](https://img.shields.io/badge/GeoPandas-Mapas-139c5a?style=for-the-badge)](https://geopandas.org)
 [![Folium](https://img.shields.io/badge/Folium-Interativo-77b829?style=for-the-badge)](https://python-visualization.github.io/folium/)
 [![SHAP](https://img.shields.io/badge/SHAP-TreeExplainer-00b894?style=for-the-badge)](https://shap.readthedocs.io)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
+[![Streamlit](https://img.shields.io/badge/Streamlit-App-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white)](https://housepriceskc-4dp6hcnpzqvubocewirhfh.streamlit.app/estimador)
 [![License](https://img.shields.io/badge/License-MIT-8b949e?style=for-the-badge)](LICENSE)
 
 > Pipeline completa de **regressão** para prever o preço de venda de imóveis
@@ -15,7 +15,7 @@
 > (GeoPandas + Folium), **Ray Tune** para otimização e **transformação log**
 > do target. `Pipeline` sklearn + XGBoost + SHAP + mapas.
 
-🔗 **[Acessar App no Streamlit Cloud](#)** _(atualizar após deploy)_
+🔗 **[Acessar App no Streamlit Cloud](https://housepriceskc-4dp6hcnpzqvubocewirhfh.streamlit.app/estimador)**
 
 ---
 
